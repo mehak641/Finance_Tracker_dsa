@@ -1,0 +1,6 @@
+budget:50000.0
+income:500000.0
+expenses:10000.0
+transactions:
+income|500000.0|Salary|14/05/2025|Salary
+expense|10000.0|Rent|14/05/2025|Rent pay
